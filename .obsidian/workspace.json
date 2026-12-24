@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pentesting Process/Intro to Pentesting.md",
+                "file": "README.md.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Intro to Pentesting"
+              "title": "README.md"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Pentesting Process/Intro to Pentesting.md",
+                "file": "README.md.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Pentesting Process/Intro to Pentesting.md",
+                "file": "README.md.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Pentesting Process/Intro to Pentesting.md",
+                "file": "README.md.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,10 +190,10 @@
   },
   "active": "547069a0aef78b86",
   "lastOpenFiles": [
-    "Information Gathering/Footprinting.md",
     "Pentesting Process/Intro to Pentesting.md",
+    "README.md.md",
+    "Information Gathering/Footprinting.md",
     "Information Gathering/Network Enumeration.md",
-    "Untitled.md",
     "Pentesting Process",
     "Information Gathering"
   ]
