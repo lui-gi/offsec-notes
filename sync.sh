@@ -2,4 +2,4 @@
 
 # script for automating git syncing this repository to remote; in testing
 
-git add .; git commit -m sync; git push
+git add .; git commit -m "sync via script"; git push
