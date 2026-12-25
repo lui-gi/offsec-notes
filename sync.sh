@@ -4,22 +4,13 @@
 
 git add .; git commit -m "sync via script"; git push
 
-: '
-if [[ "$1" == "" ]]; then
-	git add .; git commit -m "sync via script"; git push
-else
-	echo "testing"
-fi
-if [[ $# -eq 0 ]]; t
-
-
 while getopts 'us' OPTION; do
 	case "$OPTION" in
 	u)
-		echo "you have supplied the -u flag"
+		echo "you have supplied the user flag"
 		;;
 	s)
-		echo "you have supplied the -s flag"
+		echo "you have supplied the system flag"
 		;;
 	*) 
 		echo "script usage: ./sync.sh [-u] [-s]" >&2
@@ -28,4 +19,3 @@ while getopts 'us' OPTION; do
 	esac
 done
 shift "$(($OPTIND -1))"
-'	
