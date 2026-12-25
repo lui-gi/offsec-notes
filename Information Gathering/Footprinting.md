@@ -1694,14 +1694,24 @@ Enumerate the NFS service and submit the contents of the flag.txt in the "nfssha
 
 **DNS Servers**
 
-| Server Type | Description |
-| :---- | :---- |
-| DNS Root Server | responsible for the top-level domains (TLD). requested if the name server doesn't respond, root server is the central interface between users and content on the internet (links domain and IP addresses). the ICANN coordinates the work of the root name servers. 13 root servers around the world |
-| Authoritative Nameserver | hold authority for a particular zone. they only answer queries from their area of responsibility and their information is binding. if an authoritative name server cannot answer a client's query, the root name server takes over at that point. based on country, company, etc., authoritative nameservers provide answers to recursive DNS nameservers, assisting in finding the specific web servers |
-| Non-authoritative Nameserver | Non-authoritative name servers are not responsible for a particular DNS zone. instead, they collect info on specific DNS zones themselves, which is done via recursive or iterative DNS querying |
-| Caching DNS Server | these cache information from other name servers for a specified time period / amount of time. the authoritative name server determines the duration of this storage |
-| Forwarding Server | perform only one function: forward DNS queries to another DNS server |
-| Resolver | these are not authoritative DNS servers, they instead perform name resolution locally in the computer or router |
+| Server Type                  | Description                                                                                                                                                                                                                                                                                                                                                                                              |
+| :--------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| DNS Root Server              | responsible for the top-level domains (TLD). requested if the name server doesn't respond, root server is the central interface between users and content on the internet (links domain and IP addresses). the ICANN coordinates the work of the root name servers. 13 root servers around the world                                                                                                     |
+| Authoritative Nameserver     | hold authority for a particular zone. they only answer queries from their area of responsibility and their information is binding. if an authoritative name server cannot answer a client's query, the root name server takes over at that point. based on country, company, etc., authoritative nameservers provide answers to recursive DNS nameservers, assisting in finding the specific web servers |
+| Non-authoritative Nameserver | Non-authoritative name servers are not responsible for a particular DNS zone. instead, they collect info on specific DNS zones themselves, which is done via recursive or iterative DNS querying                                                                                                                                                                                                         |
+| Caching DNS Server           | these cache information from other name servers for a specified time period / amount of time. the authoritative name server determines the duration of this storage                                                                                                                                                                                                                                      |
+| Forwarding Server            | perform only one function: forward DNS queries to another DNS server                                                                                                                                                                                                                                                                                                                                     |
+| Resolver                     | these are not authoritative DNS servers, they instead perform name resolution locally in the computer or router                                                                                                                                                                                                                                                                                          |
 
-- DNS is mainly unencrypted
+- DNS is mainly unencrypted, queries can easily be intercepted and read
+-  new gen: DNS over TLS or DNS over HTTPS (DoT and DoH)
+
+**DNS Records**
+- have various tasks, seen below
+
+| DNS Record | Description |
+| ---------- | ----------- |
+|            |             |
+
+
 
